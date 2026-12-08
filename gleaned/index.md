@@ -4,8 +4,7 @@ layout: default
 
 ## Gleanings
 
-> **### [A Command to Flee](./A-Command-to-Flee)**
-
+** [A Command to Flee](./A-Command-to-Flee)**
 > The apostle Paul uses the verb (flee: φεύγω) four times in his writings. 
 
 >> **[Beware](./Beware)**: The Lord Jesus constantly warned his followers to watch out, beware, be careful, or be on guard. The greek verb used for this, προσέχω, can be seen across the gospels in several places.
