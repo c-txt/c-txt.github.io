@@ -6,7 +6,9 @@ layout: default
 
 > **[A Command to Flee](./A-Command-to-Flee)**: The apostle Paul uses the verb (flee: φεύγω) four times in his writings. 
 
-> **[Beware](./Beware)**: The Lord Jesus constantly warned his followers to watch out, beware, be careful, or be on guard. The greek verb used for this, προσέχω, can be seen across the gospels in several places.
+###### [Beware](./Beware)
+
+The Lord Jesus constantly warned his followers to watch out, beware, be careful, or be on guard. The greek verb used for this, προσέχω, can be seen across the gospels in several places.
 
 > **[Peters-Folly-Pauls-Difficulty](./Peters-Folly-Pauls-Difficulty)**: When Peter and the other apostles presented Matthias as a replacement for Judas' apostleship, they did not realize that they were making an error. 
 
