@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Antleo Consulting</title>
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+>
+<style>
+  .navbar-custom {
+    background-color: #d3d3d3;
+  }
+
+  .navbar-custom .navbar-brand,
+  .navbar-custom .nav-link {
+    color: #7a4b24;
+  }
+
+  .navbar-custom .nav-link:hover,
+  .navbar-custom .nav-link:focus {
+    color: #4f3017;
+  }
+
+  .navbar-custom .navbar-toggler {
+    border-color: #7a4b24;
+  }
+
+  .navbar-custom .navbar-toggler-icon {
+    filter: invert(35%) sepia(24%) saturate(1000%) hue-rotate(350deg);
+  }
+
+/* For the hamburger menu to X on expand */
+
+.navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
+  background-image: none;
+  display: grid;
+  place-items: center;
+}
+
+.navbar-toggler[aria-expanded="true"] .navbar-toggler-icon::before {
+  content: "×";
+  font-size: 2rem;
+  line-height: 1;
+  color: currentColor;
+}
+
+/* Close: For the hamburger menu to X on expand */
+
+  .orange-row {
+    background-color: #e6c8a8;
+    color: #666;
+  }
+
+  .gray-row {
+    background-color: #e4c9b8;
+    color: #490;
+  }
+
+  .footer-custom {
+    background-color: #7a4b24;
+    color: #d3d3d3;
+  }
+
+#backToTop {
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    display: none;
+    z-index: 1030;
+  }
+
+/* Open: For the sticky Nav */
+
+#mainNav {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  transform: translateY(0);
+  transition: transform 0.25s ease-in-out;
+}
+
+#mainNav.nav-hidden {
+  transform: translateY(-100%);
+}
+
+/* Close: For the sticky Nav */
+
+
+</style>
+
+</head>
+<body>
+
+<!-- Row 1-mod: Permanently collapsed navbar with integrated logo -->
+
+<nav id="mainNav" class="navbar navbar-custom mb-0" aria-label="Main navigation">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#" aria-label="Home">
+      <img
+        src="./source/images/Antleo20_DualTone_TextIcon_500K_10dpi.png"
+        alt="Antleo logo"
+        style="max-height: 50px;"
+      >
+    </a>
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#mainNavigation"
+      aria-controls="mainNavigation"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNavigation">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+   {{ content }}
+
+
+
+
+<!-- Values Row -->
+
+    <main class="row g-0 px-4 py-4 mt-0 mb-0 orange-row" id="values">
+      <div class="col-lg-8 mx-auto">
+        <h1 class="text-end font-monospace">Our Values</h1>
+
+      <dl class="row">
+      
+        <dt class="col-sm-3 lead">quality</dt>
+        <dd class="col-sm-9">
+        <p class="lead font-monospace">we keep pushing the boundaries in our march towards perfection</p>
+        </dd>
+      
+        <dt class="col-sm-3 lead">serendipity</dt>
+        <dd class="col-sm-9">
+        <p class="lead">we seek serendipitous cross-disciplinary inspiration from the world around us</p>
+        </dd>
+        <dt class="col-sm-3 lead">simplicity</dt>
+        <dd class="col-sm-9">
+        <p class="lead">we believe that simplicity is the ultimate sophistication</p>
+        </dd>
+        <dt class="col-sm-3 lead">subtlety</dt>
+        <dd class="col-sm-9">
+        <p class="lead">we have discovered that what is subtle is often quite more effective than what is loud</p>
+        </dd>
+        <dt class="col-sm-3 lead">balance</dt>
+        <dd class="col-sm-9">
+        <p class="lead">we are creatively revitalized by the interplay between a balanced mind, spirit, and body</p>
+        </dd>
+        <dt class="col-sm-3 lead">learning</dt>
+        <dd class="col-sm-9">
+        <p class="lead">we are constantly researching markets, industries, and consumer behaviour</p>
+        </dd>
+        <dt class="col-sm-3 lead">understanding</dt>
+        <dd class="col-sm-9">
+        <p class="lead">we take the time to understand our clients unique needs, in-depth</p>
+        </dd>
+        <dt class="col-sm-3 lead">fairness</dt>
+        <dd class="col-sm-9">
+        <p class="lead">we always operate with a win-win mindset</p>
+        </dd>
+      </dl>
+
+      </div>
+    </main>
+
+
+
+
+    <!-- Row 5: Footer -->
+    <footer class="row footer-custom g-0 py-4 mt-0 mb-0">
+      <div class="col text-center">
+        <small>&copy; 2026 Your Company. All rights reserved.</small>
+      </div>
+    </footer>
+  </div>
+
+<button
+  id="backToTop"
+  class="btn btn-dark rounded-circle"
+  type="button"
+  aria-label="Back to top"
+  title="Back to top"
+>
+  <i class="bi bi-arrow-up" aria-hidden="true"></i>
+</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  const nav = document.getElementById("mainNav");
+  const backToTop = document.getElementById("backToTop");
+
+  function updateBackToTop() {
+    backToTop.style.display =
+      nav.getBoundingClientRect().bottom <= 0 ? "block" : "none";
+  }
+
+  window.addEventListener("scroll", updateBackToTop, { passive: true });
+  window.addEventListener("resize", updateBackToTop);
+
+  backToTop.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  updateBackToTop();
+</script>
+
+
+<script>
+  // For sticky scroll 
+  const mainNav = document.getElementById("mainNav");
+  let previousScrollY = window.scrollY;
+
+  window.addEventListener("scroll", () => {
+    const currentScrollY = window.scrollY;
+    const scrollingDown = currentScrollY > previousScrollY;
+
+    if (currentScrollY <= 0 || !scrollingDown) {
+      mainNav.classList.remove("nav-hidden");
+    } else if (currentScrollY > mainNav.offsetHeight) {
+      mainNav.classList.add("nav-hidden");
+    }
+
+    previousScrollY = currentScrollY;
+  }, { passive: true });
+</script>
+
+
+
+<script>
+  // To close the nav on clicking a link
+  const mainNavigation = document.getElementById("mainNavigation");
+
+  mainNavigation.querySelectorAll(".nav-link").forEach((link) => {
+    link.addEventListener("click", () => {
+      bootstrap.Collapse.getOrCreateInstance(mainNavigation).hide();
+    });
+  });
+</script>
+
+
+
+</body>
+</html>
