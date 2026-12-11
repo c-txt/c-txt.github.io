@@ -1,4 +1,5 @@
 ---
+layout: bs-template
 ---
 
 # The Friends and Foes of Jesus
